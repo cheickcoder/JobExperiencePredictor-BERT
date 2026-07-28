@@ -1,6 +1,4 @@
 """
-model.py
-
 Définition du modèle BERT pour la classification
 du niveau d'expérience des offres d'emploi.
 """
@@ -126,4 +124,4 @@ class BertJobClassifier(nn.Module):
                 dim=1
             )
 
-        return predicted_class, probabilitiess
+        return predicted_class, probabilities

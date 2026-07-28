@@ -1,0 +1,20 @@
+2026-07-27 08:46:29,202 INFO    MainThread:25180 [wandb_setup.py:_flush():81] Current SDK version is 0.28.0
+2026-07-27 08:46:29,202 INFO    MainThread:25180 [wandb_setup.py:_flush():81] Configure stats pid to 25180
+2026-07-27 08:46:29,202 INFO    MainThread:25180 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-07-27 08:46:29,203 INFO    MainThread:25180 [wandb_init.py:setup_run_log_directory():725] Logging user logs to C:\Users\KEITA110699\Documents\devoir-nlp\JobExperiencePredictor-BERT\wandb\run-20260727_084629-z4o7dmtt\logs\debug.log
+2026-07-27 08:46:29,204 INFO    MainThread:25180 [wandb_init.py:setup_run_log_directory():726] Logging internal logs to C:\Users\KEITA110699\Documents\devoir-nlp\JobExperiencePredictor-BERT\wandb\run-20260727_084629-z4o7dmtt\logs\debug-internal.log
+2026-07-27 08:46:29,205 INFO    MainThread:25180 [wandb_init.py:init():768] calling init triggers
+2026-07-27 08:46:29,205 INFO    MainThread:25180 [wandb_init.py:init():773] wandb.init called with sweep_config: {}
+config: {'model': 'bert-base-uncased', 'epochs': 3, 'batch_size': 16, 'learning_rate': 2e-05, 'weight_decay': 0.01, 'max_length': 256, 'optimizer': 'AdamW', 'loss': 'CrossEntropyLoss', 'device': 'cpu', '_wandb': {}}
+2026-07-27 08:46:29,206 INFO    MainThread:25180 [wandb_init.py:init():816] starting backend
+2026-07-27 08:46:29,206 INFO    MainThread:25180 [wandb_init.py:init():831] sending inform_init request
+2026-07-27 08:46:30,234 INFO    MainThread:25180 [wandb_init.py:init():836] backend started and connected
+2026-07-27 08:46:30,239 INFO    MainThread:25180 [wandb_init.py:init():906] updated telemetry
+2026-07-27 08:46:30,922 INFO    MainThread:25180 [wandb_init.py:init():929] communicating run to backend with 90.0 second timeout
+2026-07-27 08:46:31,885 INFO    MainThread:25180 [wandb_init.py:init():974] starting run threads in backend
+2026-07-27 08:46:32,856 INFO    MainThread:25180 [wandb_run.py:_console_start():2523] atexit reg
+2026-07-27 08:46:32,857 INFO    MainThread:25180 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-07-27 08:46:32,857 INFO    MainThread:25180 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-07-27 08:46:32,857 INFO    MainThread:25180 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-07-27 08:46:32,872 INFO    MainThread:25180 [wandb_init.py:init():1012] run started, returning control to user process
+2026-07-27 08:46:32,873 INFO    MainThread:25180 [wandb_watch.py:_watch():69] Watching

@@ -1,6 +1,4 @@
 """
-dataset.py
-
 Création du Dataset PyTorch pour BERT.
 """
 
