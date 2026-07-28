@@ -1,0 +1,27 @@
+{
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "CPython 3.10.11",
+  "startedAt": "2026-07-27T13:04:25.656331Z",
+  "program": "C:\\Users\\KEITA110699\\Documents\\devoir-nlp\\JobExperiencePredictor-BERT\\src\\train.py",
+  "codePath": "src\\train.py",
+  "codePathLocal": "src\\train.py",
+  "git": {
+    "remote": "https://github.com/cheickcoder/JobExperiencePredictor-BERT",
+    "commit": "89260022e1da33c6eb8d5a4453794bb67af732ca"
+  },
+  "root": "C:\\Users\\KEITA110699\\Documents\\devoir-nlp\\JobExperiencePredictor-BERT",
+  "host": "GC-5CG3164DZQ",
+  "executable": "C:\\Users\\KEITA110699\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+  "cpu_count": 4,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "510838247424",
+      "used": "391260340224"
+    }
+  },
+  "memory": {
+    "total": "16844550144"
+  },
+  "writerId": "wkpi6qk6u2ucbim51k1b9k2qpsaugylk"
+}

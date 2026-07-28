@@ -1,6 +1,4 @@
 """
-predict.py
-
 Prédiction du niveau d'expérience d'une offre d'emploi
 à partir de sa description.
 """

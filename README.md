@@ -387,11 +387,9 @@ Les graphiques suivants sont disponibles :
 
 Les principales difficultés rencontrées sont :
 
-- descriptions très longues
-- déséquilibre des classes
 - temps d'entraînement élevé
-- gestion de la mémoire GPU
-- téléchargement initial du modèle BERT
+- ma machine pas trop adapté à faire les entrainements
+- faire plus que ce qui m'a été demandé
 
 ---
 
@@ -406,22 +404,6 @@ Le projet propose :
 - Early Stopping
 - Calcul des métriques
 - Matrice de confusion
-
----
-
-# 💡 Remarque
-
-L'énoncé mentionne une **classification de sentiments**.
-
-Cependant, le dataset fourni ne contient aucun label de sentiments (positif, neutre, négatif).
-
-Le projet a donc été adapté afin de réaliser une **classification supervisée multi-classes**, où la variable cible est :
-
-```
-required_experience
-```
-
-Cette adaptation respecte les principes d'utilisation de BERT pour la classification de texte tout en exploitant les données effectivement disponibles.
 
 ---
 

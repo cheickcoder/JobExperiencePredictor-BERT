@@ -60,7 +60,7 @@ def save_model(model):
         MODEL_PATH
     )
 
-    print(f"\n✅ Modèle sauvegardé : {MODEL_PATH}")
+    print(f"\n Modèle sauvegardé : {MODEL_PATH}")
 
 
 def load_model(model):
@@ -95,7 +95,7 @@ def save_label_encoder(label_encoder):
         LABEL_ENCODER_PATH
     )
 
-    print(f"✅ LabelEncoder sauvegardé : {LABEL_ENCODER_PATH}")
+    print(f" LabelEncoder sauvegardé : {LABEL_ENCODER_PATH}")
 
 
 def load_label_encoder():
